@@ -1,2 +1,22 @@
-# V1.0
-New updates will appear here
+# V1.6
+
+WHAT'S NEW IN THIS VERSION
+
+- Meet Iris, the new smart assistant, replacing Luna.
+- New updates button.
+- New fast DNS option.
+- Extensive security improvements and fixed vulnerabilities.
+- New languages: now supports up to 11 languages.
+- General user interface improvements.
+- Performance improvements.
+- Faster finishing: parts are written directly into one file, with no merge step and less disk space needed.
+- Smoother, steadier download speed and time remaining.
+- Safer resume when the file has changed on the server.
+- Fixed a case where a browser download could be downloaded twice.
+- Torrents: each new torrent gets its own folder, safer deletion, and better time remaining.
+- Fixed some normal links being treated as torrents.
+- Deleting a completed download with its files now sends them to the Recycle Bin.
+- Finished and cancelled downloads can no longer change status by mistake.
+- A clear "please wait" message while videos are being prepared and downloaded, in all languages.
+- New sidebar icons.
+- Better screen reader support.
